@@ -19,7 +19,16 @@ Required argument - the number of game **(appId)** from Steam<br>
 _notice:_ If the the currency parameter is empty, it will be replaced by USD<br>
 
 #Example
-`'use strict';<br>const SteamMarket = require('steam-market-uti');<br>const steamMarket = new SteamMarket();<br>steamMarket.getCSGOItemPrice('Tec-9 | Army Mesh (Well-Worn)')<br>.then(result => {<br>//	Handle result<br>})<br>.catch(error => {<br>//	Handle error<br>});<br>`<br>
+`'use strict';
+const SteamMarket = require('steam-market-uti');
+const steamMarket = new SteamMarket();
+steamMarket.getCSGOItemPrice('Tec-9 | Army Mesh (Well-Worn)')
+.then(result => {
+//	Handle result
+})
+.catch(error => {
+//	Handle error
+});`<br>
 
 #Miscellaneous
 You can take the option marketHash from https://steamcommunity.com/market/<br>
