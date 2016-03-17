@@ -40,18 +40,6 @@ isMedian (by default - true) allows you to choose what price you want to learn: 
 
 _notice:_ If the the currency parameter is empty, it will be replaced by USD
 
-##Example
-`'use strict';
-const SteamMarket = require('steam-market-uti');
-const steamMarket = new SteamMarket();
-steamMarket.getCSGOItemPrice('Tec-9 | Army Mesh (Well-Worn)')
-.then(result => {
-//	Handle result
-})
-.catch(error => {
-//	Handle error
-});`
-
 
 #Miscellaneous
 You can take the option marketHash from https://steamcommunity.com/market/
